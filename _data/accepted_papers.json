@@ -188,14 +188,6 @@
     "url": "https://openreview.net/forum?id=oJjDExqOEo"
   },
   {
-    "number": 60,
-    "title": "Does Benchmark Correlation Predict Selection Quality for Protein Design?",
-    "authors": [
-      "Saanvi Skanda Subramanian"
-    ],
-    "url": "https://openreview.net/forum?id=KxSFpyRXzp"
-  },
-  {
     "number": 62,
     "title": "When the Judge Drifts: Separating Safety Behavior from Its Measurement Along a GRPO Trajectory",
     "authors": [
@@ -1403,18 +1395,6 @@
     "url": "https://openreview.net/forum?id=wstbv0YWGz"
   },
   {
-    "number": 326,
-    "title": "How Much Can Repeated Running Buy? A Measured Variance Ceiling for LLM Code Evaluation",
-    "authors": [
-      "Yongxi Zhou",
-      "Lai Yun Choi",
-      "Jiaxi Wen",
-      "Wenbo Ye",
-      "Junwei Yao"
-    ],
-    "url": "https://openreview.net/forum?id=783u5LW5QH"
-  },
-  {
     "number": 327,
     "title": "When Accuracy Is Not Enough: Evaluating Trustworthiness in High-Stakes Lease Interpretation",
     "authors": [
@@ -1973,14 +1953,6 @@
       "Aram Bagdasarian"
     ],
     "url": "https://openreview.net/forum?id=xgRDkHFZ4G"
-  },
-  {
-    "number": 454,
-    "title": "What Does Held-Out Accuracy License? A Stated-Inference Evaluation Protocol for Few-Shot Prompt Tuning",
-    "authors": [
-      "Keisuke Yokota"
-    ],
-    "url": "https://openreview.net/forum?id=Gm5CCp06Ll"
   },
   {
     "number": 455,
