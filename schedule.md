@@ -33,6 +33,7 @@ use-site-title: true
   .tae-schedule .title a:hover { color: var(--accent); }
   .tae-schedule .people { display: block; font-family: var(--font-display); font-size: var(--fs-body); font-weight: 500; color: var(--ink); }
   .tae-schedule .moderator { display: block; margin-top: 4px; font-size: var(--fs-meta); font-style: italic; color: var(--ink-2); }
+  .tae-schedule .talk-title { display: block; margin-top: 4px; font-size: var(--fs-body); font-style: italic; color: var(--ink-2); }
   .tae-talk td { background: color-mix(in srgb, var(--c-talk) 7%, var(--paper)); } .tae-talk td.time { border-left-color: var(--c-talk); } .tae-talk .kind { color: var(--c-talk); }
   .tae-poster td { background: color-mix(in srgb, var(--c-poster) 8%, var(--paper)); } .tae-poster td.time { border-left-color: var(--c-poster); } .tae-poster .kind { color: var(--c-poster); }
   .tae-break td { background: color-mix(in srgb, var(--c-break) 9%, var(--paper)); } .tae-break td.time { border-left-color: var(--c-break); } .tae-break .kind { color: var(--c-break); }
@@ -56,12 +57,12 @@ use-site-title: true
   <tr class="tae-talk"><td class="time">09:00 - 09:45</td><td class="what"><span class="kind">Invited Talk 2</span><span class="title"><a href="/speakers">James Bailey</a></span></td></tr>
   <tr class="tae-break"><td class="time">09:45 - 10:15</td><td class="what"><span class="title">Coffee Break and Discussion</span></td></tr>
   <tr class="tae-talk"><td class="time">10:15 - 11:00</td><td class="what"><span class="kind">Invited Talk 3</span><span class="title"><a href="/speakers">Soheil Feizi</a></span></td></tr>
-  <tr class="tae-talk"><td class="time">11:00 - 11:45</td><td class="what"><span class="kind">Invited Talk 4</span><span class="title"><a href="/speakers">Jindong Gu</a></span></td></tr>
+  <tr class="tae-talk"><td class="time">11:00 - 11:45</td><td class="what"><span class="kind">Invited Talk 4</span><span class="title"><a href="/speakers">Jindong Gu</a></span><span class="talk-title">Responsible Text-to-Image Generation</span></td></tr>
   <tr class="tae-poster"><td class="time">11:45 - 12:45</td><td class="what"><span class="title">Poster Session 1 and Lunch Break</span></td></tr>
-  <tr class="tae-talk"><td class="time">12:45 - 13:30</td><td class="what"><span class="kind">Invited Talk 5</span><span class="title"><a href="/speakers">Tiberio Caetano</a></span></td></tr>
-  <tr class="tae-talk"><td class="time">13:30 - 14:15</td><td class="what"><span class="kind">Invited Talk 6</span><span class="title"><a href="/speakers">Liming Zhu</a></span></td></tr>
+  <tr class="tae-talk"><td class="time">12:45 - 13:30</td><td class="what"><span class="kind">Invited Talk 5</span><span class="title"><a href="/speakers">Tiberio Caetano</a></span><span class="talk-title">The easiest person to fool: a reminder from Feynman for frontier AI evaluation</span></td></tr>
+  <tr class="tae-talk"><td class="time">13:30 - 14:15</td><td class="what"><span class="kind">Invited Talk 6</span><span class="title"><a href="/speakers">Liming Zhu</a></span><span class="talk-title">When Does an AI Evaluation Still Apply?</span></td></tr>
   <tr class="tae-poster"><td class="time">14:15 - 15:15</td><td class="what"><span class="title">Poster Session 2 and Coffee Break</span></td></tr>
-  <tr class="tae-talk"><td class="time">15:15 - 16:00</td><td class="what"><span class="kind">Invited Talk 7</span><span class="title"><a href="/speakers">Kate Conroy</a></span></td></tr>
+  <tr class="tae-talk"><td class="time">15:15 - 16:00</td><td class="what"><span class="kind">Invited Talk 7</span><span class="title"><a href="/speakers">Kate Conroy</a></span><span class="talk-title">AI Safety from benchmarks to systems safety</span></td></tr>
   <tr class="tae-panel"><td class="time">16:00 - 16:45</td><td class="what"><span class="kind">Panel Discussion</span><span class="people">Kate Conroy, Tim Rutherford, Zoe Jay Hawkins, Jindong Gu, Liming Zhu</span><span class="moderator">Moderator: James Bailey</span></td></tr>
   <tr class="tae-remarks"><td class="time">16:45 - 17:00</td><td class="what"><span class="title">Closing Remarks</span></td></tr>
 </table>
